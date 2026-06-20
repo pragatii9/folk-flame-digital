@@ -1,73 +1,40 @@
-# Welcome to your Lovable project
+# FolkFlame – Digital Art & Cultural Heritage Platform
 
-## Project info
+## Overview
 
-**URL**: https://lovable.dev/projects/bf729746-7c62-4c2c-b8e0-4b79b7f0f70c
+FolkFlame is a digital platform designed to preserve, promote, and celebrate traditional art, culture, and heritage by connecting artists, cultural organizations, and audiences through technology.
 
-## How can I edit this code?
+The platform provides a centralized space where users can discover cultural events, explore traditional art forms, learn about regional heritage, and support local artists. By leveraging modern web technologies, FolkFlame helps bridge the gap between traditional cultural practices and today's digital-first generation.
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
+## Problem Statement
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/bf729746-7c62-4c2c-b8e0-4b79b7f0f70c) and start prompting.
+Many traditional art forms, folk traditions, and cultural practices face challenges in reaching modern audiences due to limited digital presence and accessibility.
 
-Changes made via Lovable will be committed automatically to this repo.
+FolkFlame addresses these challenges by:
 
-**Use your preferred IDE**
+* Providing visibility to local artists and creators.
+* Promoting cultural events and heritage initiatives.
+* Preserving traditional knowledge digitally.
+* Encouraging cultural engagement among younger generations.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+---
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Key Features
 
-Follow these steps:
+### Artist Showcase
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+* Dedicated profiles for artists and creators.
+* Portfolio display for artwork and cultural contributions.
+* Increased visibility for emerging talent.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### Cultural Heritage Repository
 
-# Step 3: Install the necessary dependencies.
-npm i
+* Digital preservation of traditional art forms.
+* Documentation of cultural practices and heritage.
+* Easy access to educational resources.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+### Event Discovery Platform
 
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/bf729746-7c62-4c2c-b8e0-4b79b7f0f70c) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+* Browse
